@@ -1,5 +1,19 @@
 # Erdős 593: classification, finite structure and quantitative questions
 
+<!-- mathematical-illustration -->
+## Why is a ring of six triples unavoidable but a ring of five avoidable?
+
+Color the vertices of a collection of triples. Suppose that even with a countably infinite supply of colors, some triple always ends up all one color. Which finite patterns must appear in every such collection? Erdős Problem 593 asks for a description of these **obligatory** patterns.
+
+Give each edge of a pentagon or a hexagon its own third vertex to make a triple. For these rings, the deciding test is whether two colors can alternate around the original corners. Only the hexagon passes. Eric Li posted the first complete proof of the classification. [Samuil Petkov’s manuscript](review/2026-10-13-readability/erdos593_obligatory_triple_systems.tex) gives an alternative proof verified in Lean 4 and studies how obligatory systems can be assembled from smaller pieces.
+
+![A pair of rings with one private point per triple. Alternating colors on the shared vertices clash on the fifth edge and agree after six steps.](docs/intuition/motion.gif)
+
+Each shaded region is one triple, and the colors test only the cycle of shared vertices, leaving each private vertex uncolored.
+
+[Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Current author-review draft and mathematics
 
 The [current manuscript source](review/2026-10-13-readability/erdos593_obligatory_triple_systems.tex)
