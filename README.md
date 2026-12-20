@@ -1,5 +1,7 @@
 # Erdős 593: classification, finite structure and quantitative questions
 
+On Hexagon · [Obligatory triple systems](https://hexagonmath.org/2611.00563v1) · [Companion repository](https://github.com/SamPetkov/Erdos593-formalization)
+
 <!-- mathematical-illustration -->
 ## Why is a ring of six triples unavoidable but a ring of five avoidable?
 
